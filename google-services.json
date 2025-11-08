@@ -1,0 +1,31 @@
+{
+  "project_info": {
+    "project_number": "1048792269901",
+    "firebase_url": "https://my-password-vault-efffa-default-rtdb.firebaseio.com",
+    "project_id": "my-password-vault-efffa",
+    "storage_bucket": "my-password-vault-efffa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1048792269901:android:63f883ecad7d951aaa0804",
+        "android_client_info": {
+          "package_name": "Encrypted.Password.Manager"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDj5ZjEEYeQyz-d_7Nr8IRBtuo775nuQEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+  
+}

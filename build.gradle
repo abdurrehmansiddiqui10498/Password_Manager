@@ -1,0 +1,24 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+    dependencies {
+        // Updated Google Services plugin version (4.4.4 is latest from search)
+        classpath 'com.google.gms:google-services:4.4.4' 
+        
+        // Ensure you have the Kotlin Gradle plugin if using Kotlin:
+        classpath 'org.jetbrains.kotlin:kotlin-gradle-plugin:1.9.0' // Adjust version to your project's Kotlin version
+    }
+}
+
+allprojects {
+    repositories {
+        google()
+        mavenCentral() // Important for many Android libraries
+    }
+}
+
+task clean(type: Delete) {
+    delete rootProject.buildDir
+}

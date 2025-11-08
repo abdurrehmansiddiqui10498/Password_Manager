@@ -1,0 +1,55 @@
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android' 
+    // APPLY THE GOOGLE SERVICES PLUGIN HERE
+    id 'com.google.gms.google-services'
+}
+
+android {
+    namespace 'Encrypted.Password.Manager'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'Encrypted.Password.Manager'
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+}
+
+dependencies {
+    // Standard Android dependencies
+    implementation 'androidx.core:core-ktx:1.12.0'
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.recyclerview:recyclerview:1.3.2' // For the list of passwords
+    
+    // Firebase BOM (Bill of Materials) - Updated to latest version
+    implementation platform('com.google.firebase:firebase-bom:34.5.0') 
+
+    // Firebase SDKs 
+    implementation 'com.google.firebase:firebase-auth-ktx' // For Login/Signup
+    implementation 'com.google.firebase:firebase-database-ktx' // For saving password entries
+    
+    // Testing dependencies
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}
